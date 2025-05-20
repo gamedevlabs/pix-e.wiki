@@ -4,6 +4,7 @@
 - Migrate databases if necessary: ``python manage.py migrate``
 - Run frontend & backend
 - Test changes described in the PR
+- Are the frontend changes responsive and generally ok looks-wise?
 
 # Look at code
 Go through the files that where changed and check for best practices and such:
