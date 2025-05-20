@@ -1,3 +1,5 @@
+A pull request review should not take much longer than 30 minutes. The point is to find the sweetspot between error prevention and time investment.
+
 # Test changes
 - Pull branch
 - Install new dependencies if necessary: ``pip install -r requirements.txt`` ``npm install``
