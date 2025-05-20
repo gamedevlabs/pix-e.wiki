@@ -11,6 +11,9 @@ Go through the files that where changed and check for best practices and such:
 - Do models in the backend follow our given structure?
   - Do they have the fields ``created_at``, ``updated_at``
 - Are there "exploding" files, classes or methods with many lines of code?
-   - Ff yes, could it be refactored with separation of concerns?
+   - If yes, could it be refactored with separation of concerns?
 - In a similar fashion, are there files, classes or methods that require comments/documentation?
+- Are there outdated files that should be deleted?
+- Is there code that has been commented out that can instead be deleted?
+- ...
 
