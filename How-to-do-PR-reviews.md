@@ -11,6 +11,7 @@ A pull request review should not take much longer than 30 minutes. The point is 
 # Look at code
 Go through the files that where changed and check for best practices and such:
 - Are NuxtUI components used in frontend?
+- Are the import statements necessary in the frontend? (e.g. composables, components and so on are auto-imported in nuxt)
 - Do models in the backend follow our given structure?
   - Do they have the fields ``created_at``, ``updated_at``
 - Are there "exploding" files, classes or methods with many lines of code?
